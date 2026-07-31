@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dark World — Official</title>
+  <!-- CSSファイルを読み込む -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 背景用キャンバス -->
+  <canvas id="bg-canvas"></canvas>
+
+  <div class="content-wrapper">
+    <!-- ナビゲーションバー -->
+    <header class="navbar">
+      <div class="logo">DARK WORLD</div>
+      <nav class="nav-links">
+        <a href="#about">ABOUT</a>
+        <a href="#realms">REALMS</a>
+      </nav>
+    </header>
+
+    <!-- メインビジュアル -->
+    <section class="hero">
+      <span class="sub-title">REALM OF SHADOWS</span>
+      <h1 id="title">DARK WORLD</h1>
+      <p>光の届かない場所。未知の暗闇と静寂が広がる暗黒の世界へ。</p>
+      <button class="btn" id="action-btn">深淵へ進む</button>
+    </section>
+
+    <!-- カードリスト -->
+    <section class="grid-section" id="realms">
+      <div class="card">
+        <h3>01. 虚無の領域</h3>
+        <p>すべてが静止した漆黒の空間。時間の流れすら曖昧になる最深部。</p>
+      </div>
+      <div class="card">
+        <h3>02. 幻影の城</h3>
+        <p>怪しく輝く月夜に浮かび上がる古城。かつての記憶が残像として漂う。</p>
+      </div>
+      <div class="card">
+        <h3>03. 漆黒の森</h3>
+        <p>霧に包まれた枯れ木の森。かすかなネオンの光が道を照らし出す。</p>
+      </div>
+    </section>
+
+    <!-- フッター -->
+    <footer>
+      <p>&copy; 2026 Dark World. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <!-- JavaScriptファイルを読み込む -->
+  <script src="script.js"></script>
+</body>
+</html>
